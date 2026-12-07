@@ -76,7 +76,7 @@ msgstr "Código de backup usado"
 #. js-lingui-explicit-id
 #: src/emails/send-email-verification-link.email.tsx
 msgid "Confirm new email"
-msgstr ""
+msgstr "Confirmar novo email"
 
 #. js-lingui-explicit-id
 #: src/emails/send-email-verification-link.email.tsx
@@ -86,7 +86,7 @@ msgstr "Confirme o seu endereço de e-mail"
 #. js-lingui-explicit-id
 #: src/emails/send-email-verification-link.email.tsx
 msgid "Confirm your new email address"
-msgstr ""
+msgstr "Confirme o seu novo endereço de email"
 
 #. js-lingui-explicit-id
 #: src/emails/password-update-notify.email.tsx

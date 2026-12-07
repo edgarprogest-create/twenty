@@ -96,7 +96,7 @@ msgstr "Connectez-vous à Nortdesk"
 #. js-lingui-explicit-id
 #: src/components/Footer.tsx
 msgid "Contact Nortdesk support"
-msgstr ""
+msgstr "Contacter le support Nortdesk"
 
 #. js-lingui-explicit-id
 #: src/emails/password-update-notify.email.tsx
@@ -247,7 +247,7 @@ msgstr "Mot de passe mis à jour"
 #. js-lingui-explicit-id
 #: src/components/Footer.tsx
 msgid "Privacy Policy"
-msgstr ""
+msgstr "Politique de confidentialité"
 
 #. js-lingui-explicit-id
 #: src/emails/warn-suspended-workspace.email.tsx
@@ -262,12 +262,12 @@ msgstr "Réactiver l’espace de travail"
 #. js-lingui-explicit-id
 #: src/components/Footer.tsx
 msgid "Read Nortdesk's privacy policy"
-msgstr ""
+msgstr "Lire la politique de confidentialité de Nortdesk"
 
 #. js-lingui-explicit-id
 #: src/components/Footer.tsx
 msgid "Read Nortdesk's terms of service"
-msgstr ""
+msgstr "Lire les conditions d'utilisation de Nortdesk"
 
 #. js-lingui-explicit-id
 #: src/emails/password-reset-link.email.tsx
@@ -308,12 +308,12 @@ msgstr "Créer un nouvel espace de travail"
 #. js-lingui-explicit-id
 #: src/components/Footer.tsx
 msgid "Support"
-msgstr ""
+msgstr "Support"
 
 #. js-lingui-explicit-id
 #: src/components/Footer.tsx
 msgid "Terms of Service"
-msgstr ""
+msgstr "Conditions d'utilisation"
 
 #. js-lingui-explicit-id
 #: src/emails/test.email.tsx

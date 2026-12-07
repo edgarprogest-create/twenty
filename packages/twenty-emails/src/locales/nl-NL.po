@@ -76,7 +76,7 @@ msgstr "Back-upcode gebruikt"
 #. js-lingui-explicit-id
 #: src/emails/send-email-verification-link.email.tsx
 msgid "Confirm new email"
-msgstr ""
+msgstr "Nieuw e-mailadres bevestigen"
 
 #. js-lingui-explicit-id
 #: src/emails/send-email-verification-link.email.tsx
@@ -86,7 +86,7 @@ msgstr "Bevestig uw e-mailadres"
 #. js-lingui-explicit-id
 #: src/emails/send-email-verification-link.email.tsx
 msgid "Confirm your new email address"
-msgstr ""
+msgstr "Bevestig je nieuwe e-mailadres"
 
 #. js-lingui-explicit-id
 #: src/emails/password-update-notify.email.tsx
@@ -96,7 +96,7 @@ msgstr "Verbinden met Nortdesk"
 #. js-lingui-explicit-id
 #: src/components/Footer.tsx
 msgid "Contact Nortdesk support"
-msgstr ""
+msgstr "Contact opnemen met Nortdesk-support"
 
 #. js-lingui-explicit-id
 #: src/emails/password-update-notify.email.tsx
@@ -247,7 +247,7 @@ msgstr "Wachtwoord bijgewerkt"
 #. js-lingui-explicit-id
 #: src/components/Footer.tsx
 msgid "Privacy Policy"
-msgstr ""
+msgstr "Privacybeleid"
 
 #. js-lingui-explicit-id
 #: src/emails/warn-suspended-workspace.email.tsx
@@ -262,12 +262,12 @@ msgstr "Werkruimte opnieuw activeren"
 #. js-lingui-explicit-id
 #: src/components/Footer.tsx
 msgid "Read Nortdesk's privacy policy"
-msgstr ""
+msgstr "Lees het privacybeleid van Nortdesk"
 
 #. js-lingui-explicit-id
 #: src/components/Footer.tsx
 msgid "Read Nortdesk's terms of service"
-msgstr ""
+msgstr "Lees de servicevoorwaarden van Nortdesk"
 
 #. js-lingui-explicit-id
 #: src/emails/password-reset-link.email.tsx
@@ -308,12 +308,12 @@ msgstr "Nieuwe werkruimte starten"
 #. js-lingui-explicit-id
 #: src/components/Footer.tsx
 msgid "Support"
-msgstr ""
+msgstr "Support"
 
 #. js-lingui-explicit-id
 #: src/components/Footer.tsx
 msgid "Terms of Service"
-msgstr ""
+msgstr "Servicevoorwaarden"
 
 #. js-lingui-explicit-id
 #: src/emails/test.email.tsx
