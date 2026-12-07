@@ -1,8 +1,8 @@
 import { styled } from '@linaria/react';
-import { Trans, useLingui } from '@lingui/react/macro';
+import { Trans } from '@lingui/react/macro';
 
 import { useWorkspaceBypass } from '@/auth/sign-in-up/hooks/useWorkspaceBypass';
-import { getTwentyWebsiteUrl } from '@/auth/utils/getTwentyWebsiteUrl';
+import { getNortdeskWebsiteUrl } from '@/auth/utils/getNortdeskWebsiteUrl';
 import { useIsCurrentLocationOnAWorkspace } from '@/domain-manager/hooks/useIsCurrentLocationOnAWorkspace';
 import { ONBOARDING_CONTENT_BLOCK_WIDTH } from '@/onboarding/constants/OnboardingContentBlockWidth';
 import { themeCssVariables } from 'twenty-ui/theme';
@@ -59,7 +59,6 @@ const StyledSeparator = styled.span`
 
 export const FooterNote = () => {
   const { isOnAWorkspace } = useIsCurrentLocationOnAWorkspace();
-  const { i18n } = useLingui();
 
   const { shouldOfferBypass, shouldUseBypass, enableBypass } =
     useWorkspaceBypass();
@@ -67,9 +66,9 @@ export const FooterNote = () => {
   if (!isOnAWorkspace) {
     return (
       <StyledCopyContainer>
-        <Trans>By using Twenty, you agree to the</Trans>{' '}
+        <Trans>By using Nortdesk, you agree to the</Trans>{' '}
         <a
-          href={getTwentyWebsiteUrl(i18n.locale, 'terms')}
+          href={getNortdeskWebsiteUrl('terms')}
           target="_blank"
           rel="noopener noreferrer"
         >
@@ -77,7 +76,7 @@ export const FooterNote = () => {
         </a>{' '}
         <Trans>and</Trans>{' '}
         <a
-          href={getTwentyWebsiteUrl(i18n.locale, 'privacy-policy')}
+          href={getNortdeskWebsiteUrl('privacy')}
           target="_blank"
           rel="noopener noreferrer"
         >
@@ -99,7 +98,7 @@ export const FooterNote = () => {
         </>
       )}
       <a
-        href={getTwentyWebsiteUrl(i18n.locale, 'privacy-policy')}
+        href={getNortdeskWebsiteUrl('privacy')}
         target="_blank"
         rel="noopener noreferrer"
       >
@@ -107,7 +106,7 @@ export const FooterNote = () => {
       </a>
       <StyledSeparator>•</StyledSeparator>
       <a
-        href={getTwentyWebsiteUrl(i18n.locale, 'terms')}
+        href={getNortdeskWebsiteUrl('terms')}
         target="_blank"
         rel="noopener noreferrer"
       >

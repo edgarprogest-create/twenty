@@ -34,11 +34,11 @@ export const GettingStartedKeepPlanButton = ({
         startIcon={<IconCreditCard />}
         onClick={() => openDialog(modalInstanceId)}
       >
-        {t`Keep Twenty`}
+        {t`Keep Nortdesk`}
       </Button>
       <UpdatePaymentMethodModal
         modalInstanceId={modalInstanceId}
-        title={t`Keep Twenty`}
+        title={t`Keep Nortdesk`}
         description={getGettingStartedKeepPlanDescription({
           planLabel,
           formattedTrialEnd,
