@@ -2621,10 +2621,10 @@ msgstr "Agrega el servidor MCP de Twenty a tu archivo de configuración de Libre
 msgid "Add the Twenty remote server with LM Studio's install link."
 msgstr "Agrega el servidor remoto de Twenty con el enlace de instalación de LM Studio."
 
-#. js-lingui-id: BTFMKE
+#. js-lingui-id: /PFBsN
 #: src/pages/settings/communications/SettingsWorkspaceCommunicationGroupChannelDetail.tsx
-msgid "Add these records at your DNS provider. Twenty checks them automatically."
-msgstr "Añade estos registros en tu proveedor de DNS. Twenty los verifica automáticamente."
+msgid "Add these records at your DNS provider. Nortdesk checks them automatically."
+msgstr "Añade estos registros en tu proveedor de DNS. Nortdesk los verifica automáticamente."
 
 #. js-lingui-id: Bc+ryO
 #: src/modules/related-record-paths/components/SettingsObjectRelatedRecordPathPicker.tsx
@@ -4800,10 +4800,10 @@ msgstr "Crear automáticamente registros de personas al recibir o enviar correos
 msgid "Automatically install this app on every newly created workspace"
 msgstr "Instalar automáticamente esta aplicación en cada espacio de trabajo nuevo que se cree"
 
-#. js-lingui-id: MHsVk5
+#. js-lingui-id: OpDJeh
 #: src/pages/settings/ai/components/SettingsAiModelTiersPreview.tsx
-msgid "Automatically selected by Twenty for this mode."
-msgstr "Seleccionado automáticamente por Twenty para este modo."
+msgid "Automatically selected by Nortdesk for this mode."
+msgstr "Seleccionado automáticamente por Nortdesk para este modo."
 
 #. js-lingui-id: XFGV21
 #: src/pages/settings/applications/tabs/SettingsApplicationAutoUpdateSection.tsx
@@ -5399,10 +5399,10 @@ msgstr "por {author}"
 msgid "by {trimmedAuthor}"
 msgstr "por {trimmedAuthor}"
 
-#. js-lingui-id: 8Pfllj
+#. js-lingui-id: /RwGUh
 #: src/modules/auth/sign-in-up/components/FooterNote.tsx
-msgid "By using Twenty, you agree to the"
-msgstr "Al utilizar Twenty, aceptas la"
+msgid "By using Nortdesk, you agree to the"
+msgstr "Al utilizar Nortdesk, aceptas la"
 
 #. js-lingui-id: 7l+dLC
 #: src/modules/marketplace/constants/PermissionFlagSummaryConfigs.ts
@@ -6030,10 +6030,10 @@ msgstr "Cambia dónde los proveedores de IA procesan las solicitudes y qué cons
 msgid "Changes"
 msgstr "Cambios"
 
-#. js-lingui-id: OhVo1W
+#. js-lingui-id: Qmgqk8
 #: src/modules/settings/applications/components/SettingsApplicationIframeMediaPermissionsSection.tsx
-msgid "Changes saved. Reload open Twenty tabs to apply the updated permissions. Reloading ends active calls and recordings."
-msgstr "Cambios guardados. Recarga las pestañas abiertas de Twenty para aplicar los permisos actualizados. La recarga finaliza las llamadas y grabaciones activas."
+msgid "Changes saved. Reload open Nortdesk tabs to apply the updated permissions. Reloading ends active calls and recordings."
+msgstr "Cambios guardados. Recarga las pestañas abiertas de Nortdesk para aplicar los permisos actualizados. La recarga finaliza las llamadas y grabaciones activas."
 
 #. js-lingui-id: oRH6Dq
 #: src/modules/metadata-error-handler/hooks/useMetadataErrorHandler.ts
@@ -8151,10 +8151,10 @@ msgstr "Contar todo"
 msgid "Count by"
 msgstr "Contar por"
 
-#. js-lingui-id: EEqRLn
+#. js-lingui-id: VCHWKQ
 #: src/modules/settings/workspace/components/ClickTrackingSwitch.tsx
-msgid "Count clicks by routing campaign links through Twenty before the original page."
-msgstr "Cuenta los clics redirigiendo los enlaces de la campaña a través de Twenty antes de la página original."
+msgid "Count clicks by routing campaign links through Nortdesk before the original page."
+msgstr "Cuenta los clics redirigiendo los enlaces de la campaña a través de Nortdesk antes de la página original."
 
 #. js-lingui-id: vQJINq
 #: src/modules/object-record/record-board/record-board-column/utils/getAggregateOperationLabel.ts
@@ -15518,10 +15518,10 @@ msgstr "Importar solo carpetas o etiquetas seleccionadas"
 msgid "Import or add the MCP configuration from JetBrains settings."
 msgstr "Importa o agrega la configuración MCP desde la configuración de JetBrains."
 
-#. js-lingui-id: LHHO6e
+#. js-lingui-id: u4Yi0H
 #: src/modules/getting-started/constants/GettingStartedImportPrompt.ts
-msgid "Import the attached files into Twenty. Work out which records they contain and shape the workspace around them: reuse the objects and fields that fit, add the ones that are missing, then create the records and link them together."
-msgstr "Importa los archivos adjuntos a Twenty. Determina qué registros contienen y adapta el espacio de trabajo a ellos: reutiliza los objetos y campos adecuados, añade los que faltan y, a continuación, crea los registros y vincúlalos entre sí."
+msgid "Import the attached files into Nortdesk. Work out which records they contain and shape the workspace around them: reuse the objects and fields that fit, add the ones that are missing, then create the records and link them together."
+msgstr "Importa los archivos adjuntos a Nortdesk. Determina qué registros contienen y adapta el espacio de trabajo a ellos: reutiliza los objetos y campos adecuados, añade los que faltan y, a continuación, crea los registros y vincúlalos entre sí."
 
 #. js-lingui-id: vXTVX9
 #: src/pages/onboarding/ImportContacts.tsx
@@ -16492,6 +16492,12 @@ msgstr "Widget de kanban"
 msgid "Keep executing the next nodes even if this one fails"
 msgstr "Seguir ejecutando los siguientes nodos aunque este falle"
 
+#. js-lingui-id: JLBgKS
+#: src/modules/getting-started/components/GettingStartedKeepPlanButton.tsx
+#: src/modules/getting-started/components/GettingStartedKeepPlanButton.tsx
+msgid "Keep Nortdesk"
+msgstr "Conservar Nortdesk"
+
 #. js-lingui-id: AHYRpC
 #: src/modules/settings/unsubscribers/utils/getUnsubscribePageTrackingCopy.ts
 msgid "Keep tracking my clicks"
@@ -16506,12 +16512,6 @@ msgstr "Seguir registrando mis aperturas"
 #: src/modules/settings/unsubscribers/utils/getUnsubscribePageTrackingCopy.ts
 msgid "Keep tracking my opens and clicks"
 msgstr "Seguir registrando mis aperturas y clics"
-
-#. js-lingui-id: TOIQKe
-#: src/modules/getting-started/components/GettingStartedKeepPlanButton.tsx
-#: src/modules/getting-started/components/GettingStartedKeepPlanButton.tsx
-msgid "Keep Twenty"
-msgstr "Conservar Twenty"
 
 #. js-lingui-id: 7sMeHQ
 #: src/modules/workflow/workflow-steps/workflow-actions/http-request-action/components/KeyValuePairInput.tsx
@@ -18636,10 +18636,10 @@ msgstr "El modelo es obligatorio"
 msgid "Model tier · switches to an allowed model"
 msgstr "Nivel de modelo · cambia a un modelo permitido"
 
-#. js-lingui-id: iaurWj
+#. js-lingui-id: RZQwEb
 #: src/pages/settings/ai/components/SettingsAiModelsTab.tsx
-msgid "Model used when you chat with Twenty"
-msgstr "Modelo usado cuando chateas con Twenty"
+msgid "Model used when you chat with Nortdesk"
+msgstr "Modelo usado cuando chateas con Nortdesk"
 
 #. js-lingui-id: //nm2/
 #: src/modules/settings/ai/utils/getSettingsAiTabs.ts
@@ -20646,6 +20646,27 @@ msgstr "Ninguno"
 msgid "None, only send the message"
 msgstr "Ninguno, solo enviar el mensaje"
 
+#. js-lingui-id: 1uzs0e
+#: src/pages/onboarding/SyncEmails.tsx
+msgid "Nortdesk adds the people you email and meet, and keeps them up to date without manual data entry."
+msgstr "Nortdesk añade a las personas a las que envías correos electrónicos y con las que te reúnes, y mantiene sus datos actualizados sin introducirlos manualmente."
+
+#. js-lingui-id: y0oaih
+#: src/modules/getting-started/components/step-preview/GettingStartedImportPreview.tsx
+#: src/modules/spreadsheet-import/steps/components/MatchColumnsStep/components/ColumnGrid.tsx
+msgid "Nortdesk fields"
+msgstr "Campos de Nortdesk"
+
+#. js-lingui-id: ooQFQN
+#: src/pages/settings/ai/components/SettingsAiModelsTab.tsx
+msgid "Nortdesk fills each level with the best model that meets your requirements"
+msgstr "Nortdesk completa cada nivel con el mejor modelo que cumple tus requisitos"
+
+#. js-lingui-id: 6M+NMK
+#: src/modules/onboarding/components/OnboardingInviteTeamSkipDialog.tsx
+msgid "Nortdesk works better with your team"
+msgstr "Nortdesk funciona mejor con tu equipo"
+
 #. js-lingui-id: 1IipHp
 #: src/modules/localization/hooks/useLocaleOptions.ts
 msgid "Norwegian"
@@ -22015,10 +22036,10 @@ msgstr "Diseños de página"
 msgid "Page name"
 msgstr "Nombre de la página"
 
-#. js-lingui-id: NRvxzv
+#. js-lingui-id: pwoEje
 #: src/pages/not-found/NotFound.tsx
-msgid "Page Not Found | Twenty"
-msgstr "Página no encontrada | Twenty"
+msgid "Page Not Found | Nortdesk"
+msgstr "Página no encontrada | Nortdesk"
 
 #. js-lingui-id: QbrUIo
 #: src/modules/log-console/constants/LogConsoleSources.tsx
@@ -28693,10 +28714,10 @@ msgstr "El endpoint de la API para tu proveedor compatible con OpenAI"
 msgid "The AWS region for Bedrock"
 msgstr "La región de AWS para Bedrock"
 
-#. js-lingui-id: bEyeZg
+#. js-lingui-id: RPuZ/+
 #: src/modules/applications/utils/getStandardApplicationDescription.ts
-msgid "The base data model every Twenty workspace runs on."
-msgstr "El modelo de datos base sobre el que se ejecuta cada espacio de trabajo de Twenty."
+msgid "The base data model every Nortdesk workspace runs on."
+msgstr "El modelo de datos base sobre el que se ejecuta cada espacio de trabajo de Nortdesk."
 
 #. js-lingui-id: 832YJ9
 #: src/modules/validation-rules/constants/ValidationRuleKeywords.ts
@@ -30343,36 +30364,15 @@ msgstr "Convierte true en false y false en true."
 msgid "Turquoise"
 msgstr "Turquesa"
 
-#. js-lingui-id: 8pmRvi
-#: src/pages/onboarding/SyncEmails.tsx
-msgid "Twenty adds the people you email and meet, and keeps them up to date without manual data entry."
-msgstr "Twenty añade a las personas a las que envías correos electrónicos y con las que te reúnes, y mantiene sus datos actualizados sin introducirlos manualmente."
-
 #. js-lingui-id: UXtQTZ
 #: src/modules/settings/privacy/components/SettingsPrivacySafeguards.tsx
 msgid "Twenty Cloud"
 msgstr "Twenty Cloud"
 
-#. js-lingui-id: JnaRPe
-#: src/modules/getting-started/components/step-preview/GettingStartedImportPreview.tsx
-#: src/modules/spreadsheet-import/steps/components/MatchColumnsStep/components/ColumnGrid.tsx
-msgid "Twenty fields"
-msgstr "Campos de Twenty"
-
-#. js-lingui-id: pNo8xt
-#: src/pages/settings/ai/components/SettingsAiModelsTab.tsx
-msgid "Twenty fills each level with the best model that meets your requirements"
-msgstr "Twenty completa cada nivel con el mejor modelo que cumple tus requisitos"
-
 #. js-lingui-id: WGKXUo
 #: src/modules/getting-started/components/GettingStartedBookCallSummary.tsx
 msgid "Twenty team"
 msgstr "Equipo de Twenty"
-
-#. js-lingui-id: qUadjH
-#: src/modules/onboarding/components/OnboardingInviteTeamSkipDialog.tsx
-msgid "Twenty works better with your team"
-msgstr "Twenty funciona mejor con tu equipo"
 
 #. js-lingui-id: YIjS4q
 #: src/modules/ai/hooks/useAgentModelCapabilities.ts
@@ -32556,10 +32556,10 @@ msgstr "Semanal"
 msgid "weeks"
 msgstr ""
 
-#. js-lingui-id: nTuObL
+#. js-lingui-id: O2XWQ+
 #: src/pages/auth/SignInUp.tsx
-msgid "Welcome to Twenty"
-msgstr "Bienvenido a Twenty"
+msgid "Welcome to Nortdesk"
+msgstr "Bienvenido a Nortdesk"
 
 #. js-lingui-id: t8ZvkC
 #: src/modules/onboarding/components/WorkspaceSetupChatPreamble.tsx

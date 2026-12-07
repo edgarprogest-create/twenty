@@ -2621,10 +2621,10 @@ msgstr "將 Twenty MCP 伺服器新增到您的 LibreChat 設定檔。"
 msgid "Add the Twenty remote server with LM Studio's install link."
 msgstr "使用 LM Studio 的安裝連結新增 Twenty 遠端伺服器。"
 
-#. js-lingui-id: BTFMKE
+#. js-lingui-id: /PFBsN
 #: src/pages/settings/communications/SettingsWorkspaceCommunicationGroupChannelDetail.tsx
-msgid "Add these records at your DNS provider. Twenty checks them automatically."
-msgstr "在您的 DNS 供應商新增這些記錄。Twenty 會自動檢查它們。"
+msgid "Add these records at your DNS provider. Nortdesk checks them automatically."
+msgstr "在您的 DNS 供應商新增這些記錄。Nortdesk 會自動檢查它們。"
 
 #. js-lingui-id: Bc+ryO
 #: src/modules/related-record-paths/components/SettingsObjectRelatedRecordPathPicker.tsx
@@ -4800,10 +4800,10 @@ msgstr "接收或發送電子郵件時自動創建人員記錄"
 msgid "Automatically install this app on every newly created workspace"
 msgstr "在每個新建立的工作區自動安裝此應用程式"
 
-#. js-lingui-id: MHsVk5
+#. js-lingui-id: OpDJeh
 #: src/pages/settings/ai/components/SettingsAiModelTiersPreview.tsx
-msgid "Automatically selected by Twenty for this mode."
-msgstr "Twenty 會自動為此模式選擇。"
+msgid "Automatically selected by Nortdesk for this mode."
+msgstr "Nortdesk 會自動為此模式選擇。"
 
 #. js-lingui-id: XFGV21
 #: src/pages/settings/applications/tabs/SettingsApplicationAutoUpdateSection.tsx
@@ -5399,10 +5399,10 @@ msgstr "由 {author}"
 msgid "by {trimmedAuthor}"
 msgstr "由 {trimmedAuthor} 建立"
 
-#. js-lingui-id: 8Pfllj
+#. js-lingui-id: /RwGUh
 #: src/modules/auth/sign-in-up/components/FooterNote.tsx
-msgid "By using Twenty, you agree to the"
-msgstr "使用 Twenty 即表示您同意"
+msgid "By using Nortdesk, you agree to the"
+msgstr "使用 Nortdesk 即表示您同意"
 
 #. js-lingui-id: 7l+dLC
 #: src/modules/marketplace/constants/PermissionFlagSummaryConfigs.ts
@@ -6030,10 +6030,10 @@ msgstr "變更 AI 供應商處理請求的位置及其保留的內容"
 msgid "Changes"
 msgstr "更改"
 
-#. js-lingui-id: OhVo1W
+#. js-lingui-id: Qmgqk8
 #: src/modules/settings/applications/components/SettingsApplicationIframeMediaPermissionsSection.tsx
-msgid "Changes saved. Reload open Twenty tabs to apply the updated permissions. Reloading ends active calls and recordings."
-msgstr "變更已儲存。重新載入已開啟的 Twenty 分頁以套用更新後的權限。重新載入會結束進行中的通話和錄音。"
+msgid "Changes saved. Reload open Nortdesk tabs to apply the updated permissions. Reloading ends active calls and recordings."
+msgstr "變更已儲存。重新載入已開啟的 Nortdesk 分頁以套用更新後的權限。重新載入會結束進行中的通話和錄音。"
 
 #. js-lingui-id: oRH6Dq
 #: src/modules/metadata-error-handler/hooks/useMetadataErrorHandler.ts
@@ -8151,10 +8151,10 @@ msgstr "計數所有"
 msgid "Count by"
 msgstr "計數依據"
 
-#. js-lingui-id: EEqRLn
+#. js-lingui-id: VCHWKQ
 #: src/modules/settings/workspace/components/ClickTrackingSwitch.tsx
-msgid "Count clicks by routing campaign links through Twenty before the original page."
-msgstr "在前往原始頁面前，透過 Twenty 轉送行銷活動連結以計算點擊次數。"
+msgid "Count clicks by routing campaign links through Nortdesk before the original page."
+msgstr "在前往原始頁面前，透過 Nortdesk 轉送行銷活動連結以計算點擊次數。"
 
 #. js-lingui-id: vQJINq
 #: src/modules/object-record/record-board/record-board-column/utils/getAggregateOperationLabel.ts
@@ -15518,10 +15518,10 @@ msgstr "僅匯入選定的資料夾/標籤"
 msgid "Import or add the MCP configuration from JetBrains settings."
 msgstr "從 JetBrains 設定中匯入或新增 MCP 設定。"
 
-#. js-lingui-id: LHHO6e
+#. js-lingui-id: u4Yi0H
 #: src/modules/getting-started/constants/GettingStartedImportPrompt.ts
-msgid "Import the attached files into Twenty. Work out which records they contain and shape the workspace around them: reuse the objects and fields that fit, add the ones that are missing, then create the records and link them together."
-msgstr "將附加檔案匯入 Twenty。判斷其中包含哪些記錄，並據此塑造工作區：重複使用適用的物件和欄位，新增缺少的項目，然後建立記錄並將其連結在一起。"
+msgid "Import the attached files into Nortdesk. Work out which records they contain and shape the workspace around them: reuse the objects and fields that fit, add the ones that are missing, then create the records and link them together."
+msgstr "將附加檔案匯入 Nortdesk。判斷其中包含哪些記錄，並據此塑造工作區：重複使用適用的物件和欄位，新增缺少的項目，然後建立記錄並將其連結在一起。"
 
 #. js-lingui-id: vXTVX9
 #: src/pages/onboarding/ImportContacts.tsx
@@ -16492,6 +16492,12 @@ msgstr "看板小工具"
 msgid "Keep executing the next nodes even if this one fails"
 msgstr "即使此節點失敗，仍繼續執行下一個節點"
 
+#. js-lingui-id: JLBgKS
+#: src/modules/getting-started/components/GettingStartedKeepPlanButton.tsx
+#: src/modules/getting-started/components/GettingStartedKeepPlanButton.tsx
+msgid "Keep Nortdesk"
+msgstr "保留 Nortdesk"
+
 #. js-lingui-id: AHYRpC
 #: src/modules/settings/unsubscribers/utils/getUnsubscribePageTrackingCopy.ts
 msgid "Keep tracking my clicks"
@@ -16506,12 +16512,6 @@ msgstr "繼續追蹤我的開啟次數"
 #: src/modules/settings/unsubscribers/utils/getUnsubscribePageTrackingCopy.ts
 msgid "Keep tracking my opens and clicks"
 msgstr "繼續追蹤我的開啟次數和點擊次數"
-
-#. js-lingui-id: TOIQKe
-#: src/modules/getting-started/components/GettingStartedKeepPlanButton.tsx
-#: src/modules/getting-started/components/GettingStartedKeepPlanButton.tsx
-msgid "Keep Twenty"
-msgstr "保留 Twenty"
 
 #. js-lingui-id: 7sMeHQ
 #: src/modules/workflow/workflow-steps/workflow-actions/http-request-action/components/KeyValuePairInput.tsx
@@ -18636,10 +18636,10 @@ msgstr "模型為必填"
 msgid "Model tier · switches to an allowed model"
 msgstr "模型層級 · 切換至允許的模型"
 
-#. js-lingui-id: iaurWj
+#. js-lingui-id: RZQwEb
 #: src/pages/settings/ai/components/SettingsAiModelsTab.tsx
-msgid "Model used when you chat with Twenty"
-msgstr "您與 Twenty 聊天時使用的模型"
+msgid "Model used when you chat with Nortdesk"
+msgstr "您與 Nortdesk 聊天時使用的模型"
 
 #. js-lingui-id: //nm2/
 #: src/modules/settings/ai/utils/getSettingsAiTabs.ts
@@ -20646,6 +20646,27 @@ msgstr "無"
 msgid "None, only send the message"
 msgstr "無，僅傳送訊息"
 
+#. js-lingui-id: 1uzs0e
+#: src/pages/onboarding/SyncEmails.tsx
+msgid "Nortdesk adds the people you email and meet, and keeps them up to date without manual data entry."
+msgstr "Nortdesk 會新增您寄送電子郵件和會面的對象，並且無需手動輸入資料即可讓他們的資訊保持最新。"
+
+#. js-lingui-id: y0oaih
+#: src/modules/getting-started/components/step-preview/GettingStartedImportPreview.tsx
+#: src/modules/spreadsheet-import/steps/components/MatchColumnsStep/components/ColumnGrid.tsx
+msgid "Nortdesk fields"
+msgstr "Nortdesk 欄位"
+
+#. js-lingui-id: ooQFQN
+#: src/pages/settings/ai/components/SettingsAiModelsTab.tsx
+msgid "Nortdesk fills each level with the best model that meets your requirements"
+msgstr "Nortdesk 會為每個層級配置最符合您需求的最佳模型"
+
+#. js-lingui-id: 6M+NMK
+#: src/modules/onboarding/components/OnboardingInviteTeamSkipDialog.tsx
+msgid "Nortdesk works better with your team"
+msgstr "Nortdesk 與您的團隊搭配使用效果更佳"
+
 #. js-lingui-id: 1IipHp
 #: src/modules/localization/hooks/useLocaleOptions.ts
 msgid "Norwegian"
@@ -22015,10 +22036,10 @@ msgstr "頁面佈局"
 msgid "Page name"
 msgstr "頁面名稱"
 
-#. js-lingui-id: NRvxzv
+#. js-lingui-id: pwoEje
 #: src/pages/not-found/NotFound.tsx
-msgid "Page Not Found | Twenty"
-msgstr "找不到頁面 | Twenty"
+msgid "Page Not Found | Nortdesk"
+msgstr "找不到頁面 | Nortdesk"
 
 #. js-lingui-id: QbrUIo
 #: src/modules/log-console/constants/LogConsoleSources.tsx
@@ -28693,10 +28714,10 @@ msgstr "適用於您的 OpenAI 相容供應商的 API 端點"
 msgid "The AWS region for Bedrock"
 msgstr "Bedrock 的 AWS 區域"
 
-#. js-lingui-id: bEyeZg
+#. js-lingui-id: RPuZ/+
 #: src/modules/applications/utils/getStandardApplicationDescription.ts
-msgid "The base data model every Twenty workspace runs on."
-msgstr "每個 Twenty 工作區所使用的基礎資料模型。"
+msgid "The base data model every Nortdesk workspace runs on."
+msgstr "每個 Nortdesk 工作區所使用的基礎資料模型。"
 
 #. js-lingui-id: 832YJ9
 #: src/modules/validation-rules/constants/ValidationRuleKeywords.ts
@@ -30341,36 +30362,15 @@ msgstr "將 true 轉為 false，並將 false 轉為 true。"
 msgid "Turquoise"
 msgstr "綠松石色"
 
-#. js-lingui-id: 8pmRvi
-#: src/pages/onboarding/SyncEmails.tsx
-msgid "Twenty adds the people you email and meet, and keeps them up to date without manual data entry."
-msgstr "Twenty 會新增您寄送電子郵件和會面的對象，並且無需手動輸入資料即可讓他們的資訊保持最新。"
-
 #. js-lingui-id: UXtQTZ
 #: src/modules/settings/privacy/components/SettingsPrivacySafeguards.tsx
 msgid "Twenty Cloud"
 msgstr "Twenty 雲端"
 
-#. js-lingui-id: JnaRPe
-#: src/modules/getting-started/components/step-preview/GettingStartedImportPreview.tsx
-#: src/modules/spreadsheet-import/steps/components/MatchColumnsStep/components/ColumnGrid.tsx
-msgid "Twenty fields"
-msgstr "Twenty 欄位"
-
-#. js-lingui-id: pNo8xt
-#: src/pages/settings/ai/components/SettingsAiModelsTab.tsx
-msgid "Twenty fills each level with the best model that meets your requirements"
-msgstr "Twenty 會為每個層級配置最符合您需求的最佳模型"
-
 #. js-lingui-id: WGKXUo
 #: src/modules/getting-started/components/GettingStartedBookCallSummary.tsx
 msgid "Twenty team"
 msgstr "Twenty 團隊"
-
-#. js-lingui-id: qUadjH
-#: src/modules/onboarding/components/OnboardingInviteTeamSkipDialog.tsx
-msgid "Twenty works better with your team"
-msgstr "Twenty 與您的團隊搭配使用效果更佳"
 
 #. js-lingui-id: YIjS4q
 #: src/modules/ai/hooks/useAgentModelCapabilities.ts
@@ -32554,10 +32554,10 @@ msgstr "每週"
 msgid "weeks"
 msgstr ""
 
-#. js-lingui-id: nTuObL
+#. js-lingui-id: O2XWQ+
 #: src/pages/auth/SignInUp.tsx
-msgid "Welcome to Twenty"
-msgstr "歡迎來到 Twenty"
+msgid "Welcome to Nortdesk"
+msgstr "歡迎來到 Nortdesk"
 
 #. js-lingui-id: t8ZvkC
 #: src/modules/onboarding/components/WorkspaceSetupChatPreamble.tsx

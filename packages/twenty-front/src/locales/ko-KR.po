@@ -2621,10 +2621,10 @@ msgstr "LibreChat 구성 파일에 Twenty MCP 서버를 추가하세요."
 msgid "Add the Twenty remote server with LM Studio's install link."
 msgstr "LM Studio의 설치 링크로 Twenty 원격 서버를 추가하세요."
 
-#. js-lingui-id: BTFMKE
+#. js-lingui-id: /PFBsN
 #: src/pages/settings/communications/SettingsWorkspaceCommunicationGroupChannelDetail.tsx
-msgid "Add these records at your DNS provider. Twenty checks them automatically."
-msgstr "DNS 제공업체에 이 레코드를 추가하세요. Twenty가 자동으로 확인합니다."
+msgid "Add these records at your DNS provider. Nortdesk checks them automatically."
+msgstr "DNS 제공업체에 이 레코드를 추가하세요. Nortdesk가 자동으로 확인합니다."
 
 #. js-lingui-id: Bc+ryO
 #: src/modules/related-record-paths/components/SettingsObjectRelatedRecordPathPicker.tsx
@@ -4800,10 +4800,10 @@ msgstr "이메일을 받거나 보낼 때 사람 레코드를 자동으로 생�
 msgid "Automatically install this app on every newly created workspace"
 msgstr "새로 생성된 모든 워크스페이스에 이 앱을 자동으로 설치"
 
-#. js-lingui-id: MHsVk5
+#. js-lingui-id: OpDJeh
 #: src/pages/settings/ai/components/SettingsAiModelTiersPreview.tsx
-msgid "Automatically selected by Twenty for this mode."
-msgstr "이 모드에서는 Twenty가 자동으로 선택합니다."
+msgid "Automatically selected by Nortdesk for this mode."
+msgstr "이 모드에서는 Nortdesk가 자동으로 선택합니다."
 
 #. js-lingui-id: XFGV21
 #: src/pages/settings/applications/tabs/SettingsApplicationAutoUpdateSection.tsx
@@ -5399,10 +5399,10 @@ msgstr "제작: {author}"
 msgid "by {trimmedAuthor}"
 msgstr "제작: {trimmedAuthor}"
 
-#. js-lingui-id: 8Pfllj
+#. js-lingui-id: /RwGUh
 #: src/modules/auth/sign-in-up/components/FooterNote.tsx
-msgid "By using Twenty, you agree to the"
-msgstr "Twenty를 사용함으로써 귀하는 다음에 동의합니다"
+msgid "By using Nortdesk, you agree to the"
+msgstr "Nortdesk를 사용함으로써 귀하는 다음에 동의합니다"
 
 #. js-lingui-id: 7l+dLC
 #: src/modules/marketplace/constants/PermissionFlagSummaryConfigs.ts
@@ -6030,10 +6030,10 @@ msgstr "AI 제공업체가 요청을 처리하는 위치와 보관하는 데이�
 msgid "Changes"
 msgstr "변경 사항"
 
-#. js-lingui-id: OhVo1W
+#. js-lingui-id: Qmgqk8
 #: src/modules/settings/applications/components/SettingsApplicationIframeMediaPermissionsSection.tsx
-msgid "Changes saved. Reload open Twenty tabs to apply the updated permissions. Reloading ends active calls and recordings."
-msgstr "변경 사항이 저장되었습니다. 업데이트된 권한을 적용하려면 열려 있는 Twenty 탭을 새로고침하세요. 새로고침하면 진행 중인 통화와 녹음이 종료됩니다."
+msgid "Changes saved. Reload open Nortdesk tabs to apply the updated permissions. Reloading ends active calls and recordings."
+msgstr "변경 사항이 저장되었습니다. 업데이트된 권한을 적용하려면 열려 있는 Nortdesk 탭을 새로고침하세요. 새로고침하면 진행 중인 통화와 녹음이 종료됩니다."
 
 #. js-lingui-id: oRH6Dq
 #: src/modules/metadata-error-handler/hooks/useMetadataErrorHandler.ts
@@ -8151,10 +8151,10 @@ msgstr "전체 개수"
 msgid "Count by"
 msgstr "집계 기준"
 
-#. js-lingui-id: EEqRLn
+#. js-lingui-id: VCHWKQ
 #: src/modules/settings/workspace/components/ClickTrackingSwitch.tsx
-msgid "Count clicks by routing campaign links through Twenty before the original page."
-msgstr "원본 페이지로 이동하기 전에 캠페인 링크가 Twenty를 거치도록 하여 클릭 수를 집계합니다."
+msgid "Count clicks by routing campaign links through Nortdesk before the original page."
+msgstr "원본 페이지로 이동하기 전에 캠페인 링크가 Nortdesk를 거치도록 하여 클릭 수를 집계합니다."
 
 #. js-lingui-id: vQJINq
 #: src/modules/object-record/record-board/record-board-column/utils/getAggregateOperationLabel.ts
@@ -15518,10 +15518,10 @@ msgstr "선택된 폴더/레이블만 가져오기"
 msgid "Import or add the MCP configuration from JetBrains settings."
 msgstr "JetBrains 설정에서 MCP 구성을 가져오거나 추가하세요."
 
-#. js-lingui-id: LHHO6e
+#. js-lingui-id: u4Yi0H
 #: src/modules/getting-started/constants/GettingStartedImportPrompt.ts
-msgid "Import the attached files into Twenty. Work out which records they contain and shape the workspace around them: reuse the objects and fields that fit, add the ones that are missing, then create the records and link them together."
-msgstr "첨부된 파일을 Twenty로 가져오세요. 파일에 포함된 레코드를 파악하고 그에 맞게 작업 공간을 구성하세요. 적합한 객체와 필드를 재사용하고, 누락된 항목을 추가한 다음 레코드를 생성하고 서로 연결하세요."
+msgid "Import the attached files into Nortdesk. Work out which records they contain and shape the workspace around them: reuse the objects and fields that fit, add the ones that are missing, then create the records and link them together."
+msgstr "첨부된 파일을 Nortdesk로 가져오세요. 파일에 포함된 레코드를 파악하고 그에 맞게 작업 공간을 구성하세요. 적합한 객체와 필드를 재사용하고, 누락된 항목을 추가한 다음 레코드를 생성하고 서로 연결하세요."
 
 #. js-lingui-id: vXTVX9
 #: src/pages/onboarding/ImportContacts.tsx
@@ -16492,6 +16492,12 @@ msgstr "칸반 위젯"
 msgid "Keep executing the next nodes even if this one fails"
 msgstr "이 노드가 실패하더라도 다음 노드를 계속 실행"
 
+#. js-lingui-id: JLBgKS
+#: src/modules/getting-started/components/GettingStartedKeepPlanButton.tsx
+#: src/modules/getting-started/components/GettingStartedKeepPlanButton.tsx
+msgid "Keep Nortdesk"
+msgstr "Nortdesk 유지"
+
 #. js-lingui-id: AHYRpC
 #: src/modules/settings/unsubscribers/utils/getUnsubscribePageTrackingCopy.ts
 msgid "Keep tracking my clicks"
@@ -16506,12 +16512,6 @@ msgstr "내 이메일 열람 추적 계속"
 #: src/modules/settings/unsubscribers/utils/getUnsubscribePageTrackingCopy.ts
 msgid "Keep tracking my opens and clicks"
 msgstr "내 이메일 열람 및 클릭 추적 계속"
-
-#. js-lingui-id: TOIQKe
-#: src/modules/getting-started/components/GettingStartedKeepPlanButton.tsx
-#: src/modules/getting-started/components/GettingStartedKeepPlanButton.tsx
-msgid "Keep Twenty"
-msgstr "Twenty 유지"
 
 #. js-lingui-id: 7sMeHQ
 #: src/modules/workflow/workflow-steps/workflow-actions/http-request-action/components/KeyValuePairInput.tsx
@@ -18636,10 +18636,10 @@ msgstr "모델이 필요합니다"
 msgid "Model tier · switches to an allowed model"
 msgstr "모델 등급 · 허용된 모델로 전환됨"
 
-#. js-lingui-id: iaurWj
+#. js-lingui-id: RZQwEb
 #: src/pages/settings/ai/components/SettingsAiModelsTab.tsx
-msgid "Model used when you chat with Twenty"
-msgstr "Twenty와 채팅할 때 사용하는 모델"
+msgid "Model used when you chat with Nortdesk"
+msgstr "Nortdesk와 채팅할 때 사용하는 모델"
 
 #. js-lingui-id: //nm2/
 #: src/modules/settings/ai/utils/getSettingsAiTabs.ts
@@ -20646,6 +20646,27 @@ msgstr "없음"
 msgid "None, only send the message"
 msgstr "없음, 메시지만 전송"
 
+#. js-lingui-id: 1uzs0e
+#: src/pages/onboarding/SyncEmails.tsx
+msgid "Nortdesk adds the people you email and meet, and keeps them up to date without manual data entry."
+msgstr "Nortdesk는 이메일을 주고받거나 만나는 사람을 추가하고, 수동으로 데이터를 입력하지 않아도 최신 상태로 유지합니다."
+
+#. js-lingui-id: y0oaih
+#: src/modules/getting-started/components/step-preview/GettingStartedImportPreview.tsx
+#: src/modules/spreadsheet-import/steps/components/MatchColumnsStep/components/ColumnGrid.tsx
+msgid "Nortdesk fields"
+msgstr "Nortdesk 필드"
+
+#. js-lingui-id: ooQFQN
+#: src/pages/settings/ai/components/SettingsAiModelsTab.tsx
+msgid "Nortdesk fills each level with the best model that meets your requirements"
+msgstr "Nortdesk는 요구 사항을 충족하는 최적의 모델로 각 수준을 채웁니다"
+
+#. js-lingui-id: 6M+NMK
+#: src/modules/onboarding/components/OnboardingInviteTeamSkipDialog.tsx
+msgid "Nortdesk works better with your team"
+msgstr "Nortdesk는 팀과 함께 사용할 때 더 효과적입니다"
+
 #. js-lingui-id: 1IipHp
 #: src/modules/localization/hooks/useLocaleOptions.ts
 msgid "Norwegian"
@@ -22015,10 +22036,10 @@ msgstr "페이지 레이아웃"
 msgid "Page name"
 msgstr "페이지 이름"
 
-#. js-lingui-id: NRvxzv
+#. js-lingui-id: pwoEje
 #: src/pages/not-found/NotFound.tsx
-msgid "Page Not Found | Twenty"
-msgstr "페이지를 찾을 수 없음 | Twenty"
+msgid "Page Not Found | Nortdesk"
+msgstr "페이지를 찾을 수 없음 | Nortdesk"
 
 #. js-lingui-id: QbrUIo
 #: src/modules/log-console/constants/LogConsoleSources.tsx
@@ -28693,10 +28714,10 @@ msgstr "OpenAI 호환 공급자용 API 엔드포인트"
 msgid "The AWS region for Bedrock"
 msgstr "Bedrock용 AWS 리전"
 
-#. js-lingui-id: bEyeZg
+#. js-lingui-id: RPuZ/+
 #: src/modules/applications/utils/getStandardApplicationDescription.ts
-msgid "The base data model every Twenty workspace runs on."
-msgstr "모든 Twenty 워크스페이스가 기반으로 하는 기본 데이터 모델입니다."
+msgid "The base data model every Nortdesk workspace runs on."
+msgstr "모든 Nortdesk 워크스페이스가 기반으로 하는 기본 데이터 모델입니다."
 
 #. js-lingui-id: 832YJ9
 #: src/modules/validation-rules/constants/ValidationRuleKeywords.ts
@@ -30341,36 +30362,15 @@ msgstr "true를 false로, false를 true로 변환합니다."
 msgid "Turquoise"
 msgstr "터콰이즈"
 
-#. js-lingui-id: 8pmRvi
-#: src/pages/onboarding/SyncEmails.tsx
-msgid "Twenty adds the people you email and meet, and keeps them up to date without manual data entry."
-msgstr "Twenty는 이메일을 주고받거나 만나는 사람을 추가하고, 수동으로 데이터를 입력하지 않아도 최신 상태로 유지합니다."
-
 #. js-lingui-id: UXtQTZ
 #: src/modules/settings/privacy/components/SettingsPrivacySafeguards.tsx
 msgid "Twenty Cloud"
 msgstr "Twenty Cloud"
 
-#. js-lingui-id: JnaRPe
-#: src/modules/getting-started/components/step-preview/GettingStartedImportPreview.tsx
-#: src/modules/spreadsheet-import/steps/components/MatchColumnsStep/components/ColumnGrid.tsx
-msgid "Twenty fields"
-msgstr "Twenty 필드"
-
-#. js-lingui-id: pNo8xt
-#: src/pages/settings/ai/components/SettingsAiModelsTab.tsx
-msgid "Twenty fills each level with the best model that meets your requirements"
-msgstr "Twenty는 요구 사항을 충족하는 최적의 모델로 각 수준을 채웁니다"
-
 #. js-lingui-id: WGKXUo
 #: src/modules/getting-started/components/GettingStartedBookCallSummary.tsx
 msgid "Twenty team"
 msgstr "Twenty 팀"
-
-#. js-lingui-id: qUadjH
-#: src/modules/onboarding/components/OnboardingInviteTeamSkipDialog.tsx
-msgid "Twenty works better with your team"
-msgstr "Twenty는 팀과 함께 사용할 때 더 효과적입니다"
 
 #. js-lingui-id: YIjS4q
 #: src/modules/ai/hooks/useAgentModelCapabilities.ts
@@ -32554,10 +32554,10 @@ msgstr "매주"
 msgid "weeks"
 msgstr ""
 
-#. js-lingui-id: nTuObL
+#. js-lingui-id: O2XWQ+
 #: src/pages/auth/SignInUp.tsx
-msgid "Welcome to Twenty"
-msgstr "Twenty에 오신 것을 환영합니다"
+msgid "Welcome to Nortdesk"
+msgstr "Nortdesk에 오신 것을 환영합니다"
 
 #. js-lingui-id: t8ZvkC
 #: src/modules/onboarding/components/WorkspaceSetupChatPreamble.tsx

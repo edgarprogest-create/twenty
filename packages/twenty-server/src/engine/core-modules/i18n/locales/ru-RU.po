@@ -250,10 +250,10 @@ msgctxt "objectMetadata.description"
 msgid "A hand-picked audience of people"
 msgstr "Тщательно подобранная аудитория людей"
 
-#. js-lingui-id: TF/ZV2
+#. js-lingui-id: h8836v
 #: src/engine/core-modules/billing/reminders/services/billing-reminder.service.ts
-msgid "A heads up before your Twenty trial ends"
-msgstr "Уведомление перед окончанием пробного периода Twenty"
+msgid "A heads up before your Nortdesk trial ends"
+msgstr "Уведомление перед окончанием пробного периода Nortdesk"
 
 #. js-lingui-id: 6yZjO1
 #: src/engine/core-modules/application/application.exception.ts
@@ -2029,10 +2029,10 @@ msgstr "Дата отказа доставки"
 msgid "Bring your companies, contacts and deals from any CRM export."
 msgstr "Перенесите свои компании, контакты и сделки из экспорта любой CRM."
 
-#. js-lingui-id: YYQkoU
+#. js-lingui-id: RfaDOo
 #: src/engine/core-modules/getting-started/constants/getting-started-step-content.constant.ts
-msgid "Bring your team into Twenty."
-msgstr "Пригласите свою команду в Twenty."
+msgid "Bring your team into Nortdesk."
+msgstr "Пригласите свою команду в Nortdesk."
 
 #. js-lingui-id: 8pSVh1
 #: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-front-component-validator.service.ts
@@ -7841,10 +7841,10 @@ msgctxt "objectMetadata.description"
 msgid "Join table linking message channel message associations to message folders"
 msgstr "Промежуточная таблица, связывающая ассоциации сообщений канала с папками сообщений"
 
-#. js-lingui-id: PviVyk
+#. js-lingui-id: WRE/oQ
 #: src/engine/core-modules/workspace-invitation/services/workspace-invitation.service.ts
-msgid "Join your team on Twenty"
-msgstr "Присоединяйтесь к вашей команде на Twenty"
+msgid "Join your team on Nortdesk"
+msgstr "Присоединяйтесь к вашей команде на Nortdesk"
 
 #. js-lingui-id: +KEn4d
 #: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-call-recording-standard-flat-field-metadata.util.ts
@@ -13329,10 +13329,10 @@ msgstr "Системные поля нельзя удалять"
 msgid "System fields cannot be updated"
 msgstr "Системные поля нельзя изменять"
 
-#. js-lingui-id: aK2k19
+#. js-lingui-id: +ASUjM
 #: src/engine/metadata-modules/index-metadata/services/index-metadata.service.ts
-msgid "System indexes are required for Twenty to work and cannot be deleted."
-msgstr "Системные индексы необходимы для работы Twenty и не могут быть удалены."
+msgid "System indexes are required for Nortdesk to work and cannot be deleted."
+msgstr "Системные индексы необходимы для работы Nortdesk и не могут быть удалены."
 
 #. js-lingui-id: /ojawH
 #: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-object-metadata-validator.service.ts
@@ -14543,11 +14543,11 @@ msgstr "Срок действия этого API-ключа истек. Пожа
 msgid "This API key has no role assigned."
 msgstr "Этому ключу API не назначена роль."
 
-#. js-lingui-id: zISk4k
+#. js-lingui-id: ZT+aEM
 #: src/engine/core-modules/application/application-registration/application-registration.exception.ts
 #: src/engine/core-modules/application/application.exception.ts
-msgid "This app requires a newer version of the Twenty server. Please upgrade your server or use a compatible app version."
-msgstr "Этому приложению требуется более новая версия сервера Twenty. Обновите свой сервер или используйте совместимую версию приложения."
+msgid "This app requires a newer version of the Nortdesk server. Please upgrade your server or use a compatible app version."
+msgstr "Этому приложению требуется более новая версия сервера Nortdesk. Обновите свой сервер или используйте совместимую версию приложения."
 
 #. js-lingui-id: y2nks/
 #: src/engine/core-modules/application/application.exception.ts
@@ -17080,10 +17080,10 @@ msgstr "Вебхук не найден."
 msgid "Wednesday"
 msgstr "Среда"
 
-#. js-lingui-id: TVkCrJ
+#. js-lingui-id: a4SVW1
 #: src/engine/core-modules/email-verification/services/email-verification.service.ts
-msgid "Welcome to Twenty: Please Confirm Your Email"
-msgstr "Добро пожаловать на Twenty: Пожалуйста, подтвердите ваш email"
+msgid "Welcome to Nortdesk: Please Confirm Your Email"
+msgstr "Добро пожаловать на Nortdesk: Пожалуйста, подтвердите ваш email"
 
 #. js-lingui-id: lKboI8
 #: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-record-share-standard-flat-field-metadata.util.ts
@@ -18214,6 +18214,16 @@ msgstr "Сертификат безопасности вашего почтов�
 msgid "Your GitHub account does not own the organization that publishes this package. If you are an owner, make sure you granted this app access to the organization on GitHub's authorization screen (Organization access section)."
 msgstr "Ваша учетная запись GitHub не владеет организацией, которая публикует этот пакет. Если вы являетесь владельцем, убедитесь, что вы предоставили этому приложению доступ к организации на экране авторизации GitHub (раздел Organization access)."
 
+#. js-lingui-id: yB4Fm4
+#: src/engine/core-modules/billing/reminders/services/billing-reminder.service.ts
+msgid "Your Nortdesk plan renews soon"
+msgstr "Скоро продление вашего тарифа Nortdesk"
+
+#. js-lingui-id: jW9nMN
+#: src/engine/core-modules/billing/reminders/services/billing-reminder.service.ts
+msgid "Your Nortdesk trial is ending soon"
+msgstr "Срок действия вашего пробного периода Nortdesk скоро истекает"
+
 #. js-lingui-id: bTyBrW
 #: src/engine/core-modules/auth/services/auth.service.ts
 msgid "Your Password Has Been Successfully Changed"
@@ -18250,16 +18260,6 @@ msgstr "Ваша роль в этой рабочей области не най�
 msgctxt "fieldMetadata.description"
 msgid "Your team member responsible for managing the company account"
 msgstr "Ваш член команды, ответственный за управление корпоративным аккаунтом"
-
-#. js-lingui-id: sOfbGC
-#: src/engine/core-modules/billing/reminders/services/billing-reminder.service.ts
-msgid "Your Twenty plan renews soon"
-msgstr "Скоро продление вашего тарифа Twenty"
-
-#. js-lingui-id: qW+K5e
-#: src/engine/core-modules/billing/reminders/services/billing-reminder.service.ts
-msgid "Your Twenty trial is ending soon"
-msgstr "Срок действия вашего пробного периода Twenty скоро истекает"
 
 #. js-lingui-id: 9xG1k0
 #: src/engine/core-modules/two-factor-authentication/services/two-factor-authentication-backup-code.service.ts

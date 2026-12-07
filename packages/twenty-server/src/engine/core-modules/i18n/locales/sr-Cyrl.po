@@ -250,10 +250,10 @@ msgctxt "objectMetadata.description"
 msgid "A hand-picked audience of people"
 msgstr "Пажљиво одабрана публика људи"
 
-#. js-lingui-id: TF/ZV2
+#. js-lingui-id: h8836v
 #: src/engine/core-modules/billing/reminders/services/billing-reminder.service.ts
-msgid "A heads up before your Twenty trial ends"
-msgstr "Обавештење пре истека вашег Twenty пробног периода"
+msgid "A heads up before your Nortdesk trial ends"
+msgstr "Обавештење пре истека вашег Nortdesk пробног периода"
 
 #. js-lingui-id: 6yZjO1
 #: src/engine/core-modules/application/application.exception.ts
@@ -2029,10 +2029,10 @@ msgstr "Одбијено у"
 msgid "Bring your companies, contacts and deals from any CRM export."
 msgstr "Увезите своје компаније, контакте и послове из било ког CRM извоза."
 
-#. js-lingui-id: YYQkoU
+#. js-lingui-id: RfaDOo
 #: src/engine/core-modules/getting-started/constants/getting-started-step-content.constant.ts
-msgid "Bring your team into Twenty."
-msgstr "Доведите свој тим у Twenty."
+msgid "Bring your team into Nortdesk."
+msgstr "Доведите свој тим у Nortdesk."
 
 #. js-lingui-id: 8pSVh1
 #: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-front-component-validator.service.ts
@@ -7841,10 +7841,10 @@ msgctxt "objectMetadata.description"
 msgid "Join table linking message channel message associations to message folders"
 msgstr "Спојна табела која повезује асоцијације порука канала порука са фасциклама порука"
 
-#. js-lingui-id: PviVyk
+#. js-lingui-id: WRE/oQ
 #: src/engine/core-modules/workspace-invitation/services/workspace-invitation.service.ts
-msgid "Join your team on Twenty"
-msgstr "Придружите се свом тиму на Twenty"
+msgid "Join your team on Nortdesk"
+msgstr "Придружите се свом тиму на Nortdesk"
 
 #. js-lingui-id: +KEn4d
 #: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-call-recording-standard-flat-field-metadata.util.ts
@@ -13329,10 +13329,10 @@ msgstr "Системска поља не могу бити избрисана"
 msgid "System fields cannot be updated"
 msgstr "Системска поља не могу бити ажурирана"
 
-#. js-lingui-id: aK2k19
+#. js-lingui-id: +ASUjM
 #: src/engine/metadata-modules/index-metadata/services/index-metadata.service.ts
-msgid "System indexes are required for Twenty to work and cannot be deleted."
-msgstr "Системски индекси су неопходни да би Twenty радио и не могу се избрисати."
+msgid "System indexes are required for Nortdesk to work and cannot be deleted."
+msgstr "Системски индекси су неопходни да би Nortdesk радио и не могу се избрисати."
 
 #. js-lingui-id: /ojawH
 #: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-object-metadata-validator.service.ts
@@ -14543,11 +14543,11 @@ msgstr "Овај API кључ је истекао. Молимо направит
 msgid "This API key has no role assigned."
 msgstr "Овом API кључу није додељена улога."
 
-#. js-lingui-id: zISk4k
+#. js-lingui-id: ZT+aEM
 #: src/engine/core-modules/application/application-registration/application-registration.exception.ts
 #: src/engine/core-modules/application/application.exception.ts
-msgid "This app requires a newer version of the Twenty server. Please upgrade your server or use a compatible app version."
-msgstr "Ова апликација захтева новију верзију Twenty сервера. Молимо, надоградите свој сервер или користите компатибилну верзију апликације."
+msgid "This app requires a newer version of the Nortdesk server. Please upgrade your server or use a compatible app version."
+msgstr "Ова апликација захтева новију верзију Nortdesk сервера. Молимо, надоградите свој сервер или користите компатибилну верзију апликације."
 
 #. js-lingui-id: y2nks/
 #: src/engine/core-modules/application/application.exception.ts
@@ -17080,10 +17080,10 @@ msgstr "Вебхук није пронађен."
 msgid "Wednesday"
 msgstr "Среда"
 
-#. js-lingui-id: TVkCrJ
+#. js-lingui-id: a4SVW1
 #: src/engine/core-modules/email-verification/services/email-verification.service.ts
-msgid "Welcome to Twenty: Please Confirm Your Email"
-msgstr "Добродошли у Twenty: Молимо потврдите ваш имејл"
+msgid "Welcome to Nortdesk: Please Confirm Your Email"
+msgstr "Добродошли у Nortdesk: Молимо потврдите ваш имејл"
 
 #. js-lingui-id: lKboI8
 #: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-record-share-standard-flat-field-metadata.util.ts
@@ -18214,6 +18214,16 @@ msgstr "Безбедносни сертификат вашег сервера е
 msgid "Your GitHub account does not own the organization that publishes this package. If you are an owner, make sure you granted this app access to the organization on GitHub's authorization screen (Organization access section)."
 msgstr "Ваш GitHub налог није власник организације која објављује овај пакет. Ако сте власник, уверите се да сте овој апликацији дали приступ организацији на GitHub екрану за ауторизацију (одељак Organization access)."
 
+#. js-lingui-id: yB4Fm4
+#: src/engine/core-modules/billing/reminders/services/billing-reminder.service.ts
+msgid "Your Nortdesk plan renews soon"
+msgstr "Ваш Nortdesk план ће ускоро бити обновљен"
+
+#. js-lingui-id: jW9nMN
+#: src/engine/core-modules/billing/reminders/services/billing-reminder.service.ts
+msgid "Your Nortdesk trial is ending soon"
+msgstr "Ваш Nortdesk пробни период ускоро истиче"
+
 #. js-lingui-id: bTyBrW
 #: src/engine/core-modules/auth/services/auth.service.ts
 msgid "Your Password Has Been Successfully Changed"
@@ -18250,16 +18260,6 @@ msgstr "Ваша улога у овој радној околини није п�
 msgctxt "fieldMetadata.description"
 msgid "Your team member responsible for managing the company account"
 msgstr "Ваш тимски члан задужен за управљање налогом компаније"
-
-#. js-lingui-id: sOfbGC
-#: src/engine/core-modules/billing/reminders/services/billing-reminder.service.ts
-msgid "Your Twenty plan renews soon"
-msgstr "Ваш Twenty план ће ускоро бити обновљен"
-
-#. js-lingui-id: qW+K5e
-#: src/engine/core-modules/billing/reminders/services/billing-reminder.service.ts
-msgid "Your Twenty trial is ending soon"
-msgstr "Ваш Twenty пробни период ускоро истиче"
 
 #. js-lingui-id: 9xG1k0
 #: src/engine/core-modules/two-factor-authentication/services/two-factor-authentication-backup-code.service.ts

@@ -250,10 +250,10 @@ msgctxt "objectMetadata.description"
 msgid "A hand-picked audience of people"
 msgstr "精心挑选的人群受众"
 
-#. js-lingui-id: TF/ZV2
+#. js-lingui-id: h8836v
 #: src/engine/core-modules/billing/reminders/services/billing-reminder.service.ts
-msgid "A heads up before your Twenty trial ends"
-msgstr "在您的 Twenty 试用结束前的提醒通知"
+msgid "A heads up before your Nortdesk trial ends"
+msgstr "在您的 Nortdesk 试用结束前的提醒通知"
 
 #. js-lingui-id: 6yZjO1
 #: src/engine/core-modules/application/application.exception.ts
@@ -2029,10 +2029,10 @@ msgstr "退信时间"
 msgid "Bring your companies, contacts and deals from any CRM export."
 msgstr "从任何 CRM 导出中导入您的公司、联系人和商机。"
 
-#. js-lingui-id: YYQkoU
+#. js-lingui-id: RfaDOo
 #: src/engine/core-modules/getting-started/constants/getting-started-step-content.constant.ts
-msgid "Bring your team into Twenty."
-msgstr "将您的团队带入 Twenty。"
+msgid "Bring your team into Nortdesk."
+msgstr "将您的团队带入 Nortdesk。"
 
 #. js-lingui-id: 8pSVh1
 #: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-front-component-validator.service.ts
@@ -7841,10 +7841,10 @@ msgctxt "objectMetadata.description"
 msgid "Join table linking message channel message associations to message folders"
 msgstr "用于将消息通道消息关联与消息文件夹关联起来的连接表"
 
-#. js-lingui-id: PviVyk
+#. js-lingui-id: WRE/oQ
 #: src/engine/core-modules/workspace-invitation/services/workspace-invitation.service.ts
-msgid "Join your team on Twenty"
-msgstr "加入您的团队，使用 Twenty"
+msgid "Join your team on Nortdesk"
+msgstr "加入您的团队，使用 Nortdesk"
 
 #. js-lingui-id: +KEn4d
 #: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-call-recording-standard-flat-field-metadata.util.ts
@@ -13329,10 +13329,10 @@ msgstr "系统字段无法删除"
 msgid "System fields cannot be updated"
 msgstr "系统字段无法更新"
 
-#. js-lingui-id: aK2k19
+#. js-lingui-id: +ASUjM
 #: src/engine/metadata-modules/index-metadata/services/index-metadata.service.ts
-msgid "System indexes are required for Twenty to work and cannot be deleted."
-msgstr "系统索引是 Twenty 正常运行所必需的，且不能被删除。"
+msgid "System indexes are required for Nortdesk to work and cannot be deleted."
+msgstr "系统索引是 Nortdesk 正常运行所必需的，且不能被删除。"
 
 #. js-lingui-id: /ojawH
 #: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-object-metadata-validator.service.ts
@@ -14543,11 +14543,11 @@ msgstr "此 API 密钥已过期。请创建新密钥。"
 msgid "This API key has no role assigned."
 msgstr "此 API 密钥未分配角色。"
 
-#. js-lingui-id: zISk4k
+#. js-lingui-id: ZT+aEM
 #: src/engine/core-modules/application/application-registration/application-registration.exception.ts
 #: src/engine/core-modules/application/application.exception.ts
-msgid "This app requires a newer version of the Twenty server. Please upgrade your server or use a compatible app version."
-msgstr "此应用需要更高版本的 Twenty 服务器。请升级您的服务器或使用兼容的应用版本。"
+msgid "This app requires a newer version of the Nortdesk server. Please upgrade your server or use a compatible app version."
+msgstr "此应用需要更高版本的 Nortdesk 服务器。请升级您的服务器或使用兼容的应用版本。"
 
 #. js-lingui-id: y2nks/
 #: src/engine/core-modules/application/application.exception.ts
@@ -17080,10 +17080,10 @@ msgstr "未找到 Webhook。"
 msgid "Wednesday"
 msgstr "星期三"
 
-#. js-lingui-id: TVkCrJ
+#. js-lingui-id: a4SVW1
 #: src/engine/core-modules/email-verification/services/email-verification.service.ts
-msgid "Welcome to Twenty: Please Confirm Your Email"
-msgstr "欢迎来到Twenty: 请确认您的邮箱"
+msgid "Welcome to Nortdesk: Please Confirm Your Email"
+msgstr "欢迎来到Nortdesk: 请确认您的邮箱"
 
 #. js-lingui-id: lKboI8
 #: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-record-share-standard-flat-field-metadata.util.ts
@@ -18214,6 +18214,16 @@ msgstr "您的电子邮件服务器的安全证书无效（已过期、自签名
 msgid "Your GitHub account does not own the organization that publishes this package. If you are an owner, make sure you granted this app access to the organization on GitHub's authorization screen (Organization access section)."
 msgstr "你的 GitHub 账户并不拥有发布此软件包的组织。如果你是所有者，请确保你已在 GitHub 授权页面的 Organization access 部分授予此应用对该组织的访问权限。"
 
+#. js-lingui-id: yB4Fm4
+#: src/engine/core-modules/billing/reminders/services/billing-reminder.service.ts
+msgid "Your Nortdesk plan renews soon"
+msgstr "您的 Nortdesk 方案即将续订"
+
+#. js-lingui-id: jW9nMN
+#: src/engine/core-modules/billing/reminders/services/billing-reminder.service.ts
+msgid "Your Nortdesk trial is ending soon"
+msgstr "您的 Nortdesk 试用即将结束"
+
 #. js-lingui-id: bTyBrW
 #: src/engine/core-modules/auth/services/auth.service.ts
 msgid "Your Password Has Been Successfully Changed"
@@ -18250,16 +18260,6 @@ msgstr "无法找到您在此工作区中的角色。请联系您的工作区管
 msgctxt "fieldMetadata.description"
 msgid "Your team member responsible for managing the company account"
 msgstr "负责管理公司账户的团队成员"
-
-#. js-lingui-id: sOfbGC
-#: src/engine/core-modules/billing/reminders/services/billing-reminder.service.ts
-msgid "Your Twenty plan renews soon"
-msgstr "您的 Twenty 方案即将续订"
-
-#. js-lingui-id: qW+K5e
-#: src/engine/core-modules/billing/reminders/services/billing-reminder.service.ts
-msgid "Your Twenty trial is ending soon"
-msgstr "您的 Twenty 试用即将结束"
 
 #. js-lingui-id: 9xG1k0
 #: src/engine/core-modules/two-factor-authentication/services/two-factor-authentication-backup-code.service.ts

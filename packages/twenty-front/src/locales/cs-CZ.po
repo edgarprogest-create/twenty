@@ -2621,10 +2621,10 @@ msgstr "Přidejte Twenty MCP server do svého konfiguračního souboru LibreChat
 msgid "Add the Twenty remote server with LM Studio's install link."
 msgstr "Přidejte vzdálený server Twenty pomocí instalačního odkazu LM Studio."
 
-#. js-lingui-id: BTFMKE
+#. js-lingui-id: /PFBsN
 #: src/pages/settings/communications/SettingsWorkspaceCommunicationGroupChannelDetail.tsx
-msgid "Add these records at your DNS provider. Twenty checks them automatically."
-msgstr "Přidejte tyto záznamy u svého poskytovatele DNS. Twenty je automaticky zkontroluje."
+msgid "Add these records at your DNS provider. Nortdesk checks them automatically."
+msgstr "Přidejte tyto záznamy u svého poskytovatele DNS. Nortdesk je automaticky zkontroluje."
 
 #. js-lingui-id: Bc+ryO
 #: src/modules/related-record-paths/components/SettingsObjectRelatedRecordPathPicker.tsx
@@ -4800,10 +4800,10 @@ msgstr "Automaticky vytvářet záznamy lidí při přijímání nebo odesílán
 msgid "Automatically install this app on every newly created workspace"
 msgstr "Automaticky instalovat tuto aplikaci ve všech nově vytvořených workspacích"
 
-#. js-lingui-id: MHsVk5
+#. js-lingui-id: OpDJeh
 #: src/pages/settings/ai/components/SettingsAiModelTiersPreview.tsx
-msgid "Automatically selected by Twenty for this mode."
-msgstr "Automaticky vybráno službou Twenty pro tento režim."
+msgid "Automatically selected by Nortdesk for this mode."
+msgstr "Automaticky vybráno službou Nortdesk pro tento režim."
 
 #. js-lingui-id: XFGV21
 #: src/pages/settings/applications/tabs/SettingsApplicationAutoUpdateSection.tsx
@@ -5399,10 +5399,10 @@ msgstr "od {author}"
 msgid "by {trimmedAuthor}"
 msgstr "od {trimmedAuthor}"
 
-#. js-lingui-id: 8Pfllj
+#. js-lingui-id: /RwGUh
 #: src/modules/auth/sign-in-up/components/FooterNote.tsx
-msgid "By using Twenty, you agree to the"
-msgstr "Použitím Twenty souhlasíte s"
+msgid "By using Nortdesk, you agree to the"
+msgstr "Použitím Nortdesk souhlasíte s"
 
 #. js-lingui-id: 7l+dLC
 #: src/modules/marketplace/constants/PermissionFlagSummaryConfigs.ts
@@ -6030,10 +6030,10 @@ msgstr "Změňte, kde poskytovatelé AI zpracovávají požadavky a co uchováva
 msgid "Changes"
 msgstr "Změny"
 
-#. js-lingui-id: OhVo1W
+#. js-lingui-id: Qmgqk8
 #: src/modules/settings/applications/components/SettingsApplicationIframeMediaPermissionsSection.tsx
-msgid "Changes saved. Reload open Twenty tabs to apply the updated permissions. Reloading ends active calls and recordings."
-msgstr "Změny byly uloženy. Obnovte otevřené karty Twenty, aby se použila aktualizovaná oprávnění. Obnovením se ukončí aktivní hovory a nahrávání."
+msgid "Changes saved. Reload open Nortdesk tabs to apply the updated permissions. Reloading ends active calls and recordings."
+msgstr "Změny byly uloženy. Obnovte otevřené karty Nortdesk, aby se použila aktualizovaná oprávnění. Obnovením se ukončí aktivní hovory a nahrávání."
 
 #. js-lingui-id: oRH6Dq
 #: src/modules/metadata-error-handler/hooks/useMetadataErrorHandler.ts
@@ -8151,10 +8151,10 @@ msgstr "Celkový počet"
 msgid "Count by"
 msgstr "Počítat podle"
 
-#. js-lingui-id: EEqRLn
+#. js-lingui-id: VCHWKQ
 #: src/modules/settings/workspace/components/ClickTrackingSwitch.tsx
-msgid "Count clicks by routing campaign links through Twenty before the original page."
-msgstr "Počítejte kliknutí směrováním odkazů kampaně přes Twenty před původní stránku."
+msgid "Count clicks by routing campaign links through Nortdesk before the original page."
+msgstr "Počítejte kliknutí směrováním odkazů kampaně přes Nortdesk před původní stránku."
 
 #. js-lingui-id: vQJINq
 #: src/modules/object-record/record-board/record-board-column/utils/getAggregateOperationLabel.ts
@@ -15518,10 +15518,10 @@ msgstr "Importovat pouze vybrané složky/štítky"
 msgid "Import or add the MCP configuration from JetBrains settings."
 msgstr "Naimportujte nebo přidejte konfiguraci MCP v nastavení JetBrains."
 
-#. js-lingui-id: LHHO6e
+#. js-lingui-id: u4Yi0H
 #: src/modules/getting-started/constants/GettingStartedImportPrompt.ts
-msgid "Import the attached files into Twenty. Work out which records they contain and shape the workspace around them: reuse the objects and fields that fit, add the ones that are missing, then create the records and link them together."
-msgstr "Importujte připojené soubory do Twenty. Zjistěte, jaké záznamy obsahují, a přizpůsobte jim pracovní prostor: znovu použijte vhodné objekty a pole, přidejte chybějící a poté vytvořte záznamy a propojte je."
+msgid "Import the attached files into Nortdesk. Work out which records they contain and shape the workspace around them: reuse the objects and fields that fit, add the ones that are missing, then create the records and link them together."
+msgstr "Importujte připojené soubory do Nortdesk. Zjistěte, jaké záznamy obsahují, a přizpůsobte jim pracovní prostor: znovu použijte vhodné objekty a pole, přidejte chybějící a poté vytvořte záznamy a propojte je."
 
 #. js-lingui-id: vXTVX9
 #: src/pages/onboarding/ImportContacts.tsx
@@ -16492,6 +16492,12 @@ msgstr "Kanbanový widget"
 msgid "Keep executing the next nodes even if this one fails"
 msgstr "Pokračovat ve spouštění dalších uzlů, i když tento selže"
 
+#. js-lingui-id: JLBgKS
+#: src/modules/getting-started/components/GettingStartedKeepPlanButton.tsx
+#: src/modules/getting-started/components/GettingStartedKeepPlanButton.tsx
+msgid "Keep Nortdesk"
+msgstr "Ponechat Nortdesk"
+
 #. js-lingui-id: AHYRpC
 #: src/modules/settings/unsubscribers/utils/getUnsubscribePageTrackingCopy.ts
 msgid "Keep tracking my clicks"
@@ -16506,12 +16512,6 @@ msgstr "Pokračovat ve sledování mých otevření"
 #: src/modules/settings/unsubscribers/utils/getUnsubscribePageTrackingCopy.ts
 msgid "Keep tracking my opens and clicks"
 msgstr "Pokračovat ve sledování mých otevření a kliknutí"
-
-#. js-lingui-id: TOIQKe
-#: src/modules/getting-started/components/GettingStartedKeepPlanButton.tsx
-#: src/modules/getting-started/components/GettingStartedKeepPlanButton.tsx
-msgid "Keep Twenty"
-msgstr "Ponechat Twenty"
 
 #. js-lingui-id: 7sMeHQ
 #: src/modules/workflow/workflow-steps/workflow-actions/http-request-action/components/KeyValuePairInput.tsx
@@ -18636,10 +18636,10 @@ msgstr "Model je povinný"
 msgid "Model tier · switches to an allowed model"
 msgstr "Úroveň modelu · přepne na povolený model"
 
-#. js-lingui-id: iaurWj
+#. js-lingui-id: RZQwEb
 #: src/pages/settings/ai/components/SettingsAiModelsTab.tsx
-msgid "Model used when you chat with Twenty"
-msgstr "Model používaný při chatu se službou Twenty"
+msgid "Model used when you chat with Nortdesk"
+msgstr "Model používaný při chatu se službou Nortdesk"
 
 #. js-lingui-id: //nm2/
 #: src/modules/settings/ai/utils/getSettingsAiTabs.ts
@@ -20646,6 +20646,27 @@ msgstr "Žádný"
 msgid "None, only send the message"
 msgstr "Žádný, pouze odeslat zprávu"
 
+#. js-lingui-id: 1uzs0e
+#: src/pages/onboarding/SyncEmails.tsx
+msgid "Nortdesk adds the people you email and meet, and keeps them up to date without manual data entry."
+msgstr "Nortdesk přidává lidi, kterým píšete e-maily a se kterými se setkáváte, a udržuje jejich údaje aktuální bez ručního zadávání dat."
+
+#. js-lingui-id: y0oaih
+#: src/modules/getting-started/components/step-preview/GettingStartedImportPreview.tsx
+#: src/modules/spreadsheet-import/steps/components/MatchColumnsStep/components/ColumnGrid.tsx
+msgid "Nortdesk fields"
+msgstr "Pole Nortdesk"
+
+#. js-lingui-id: ooQFQN
+#: src/pages/settings/ai/components/SettingsAiModelsTab.tsx
+msgid "Nortdesk fills each level with the best model that meets your requirements"
+msgstr "Nortdesk zaplní každou úroveň nejlepším modelem, který splňuje vaše požadavky"
+
+#. js-lingui-id: 6M+NMK
+#: src/modules/onboarding/components/OnboardingInviteTeamSkipDialog.tsx
+msgid "Nortdesk works better with your team"
+msgstr "Nortdesk funguje lépe s vaším týmem"
+
 #. js-lingui-id: 1IipHp
 #: src/modules/localization/hooks/useLocaleOptions.ts
 msgid "Norwegian"
@@ -22015,10 +22036,10 @@ msgstr "Rozvržení stránek"
 msgid "Page name"
 msgstr "Název stránky"
 
-#. js-lingui-id: NRvxzv
+#. js-lingui-id: pwoEje
 #: src/pages/not-found/NotFound.tsx
-msgid "Page Not Found | Twenty"
-msgstr "Stránka nenalezena | Twenty"
+msgid "Page Not Found | Nortdesk"
+msgstr "Stránka nenalezena | Nortdesk"
 
 #. js-lingui-id: QbrUIo
 #: src/modules/log-console/constants/LogConsoleSources.tsx
@@ -28693,10 +28714,10 @@ msgstr "Koncový bod API pro vašeho poskytovatele kompatibilního s OpenAI"
 msgid "The AWS region for Bedrock"
 msgstr "Region AWS pro Bedrock"
 
-#. js-lingui-id: bEyeZg
+#. js-lingui-id: RPuZ/+
 #: src/modules/applications/utils/getStandardApplicationDescription.ts
-msgid "The base data model every Twenty workspace runs on."
-msgstr "Základní datový model, na kterém běží každý pracovní prostor Twenty."
+msgid "The base data model every Nortdesk workspace runs on."
+msgstr "Základní datový model, na kterém běží každý pracovní prostor Nortdesk."
 
 #. js-lingui-id: 832YJ9
 #: src/modules/validation-rules/constants/ValidationRuleKeywords.ts
@@ -30341,36 +30362,15 @@ msgstr "Mění true na false a false na true."
 msgid "Turquoise"
 msgstr "Tyrkysová"
 
-#. js-lingui-id: 8pmRvi
-#: src/pages/onboarding/SyncEmails.tsx
-msgid "Twenty adds the people you email and meet, and keeps them up to date without manual data entry."
-msgstr "Twenty přidává lidi, kterým píšete e-maily a se kterými se setkáváte, a udržuje jejich údaje aktuální bez ručního zadávání dat."
-
 #. js-lingui-id: UXtQTZ
 #: src/modules/settings/privacy/components/SettingsPrivacySafeguards.tsx
 msgid "Twenty Cloud"
 msgstr "Twenty Cloud"
 
-#. js-lingui-id: JnaRPe
-#: src/modules/getting-started/components/step-preview/GettingStartedImportPreview.tsx
-#: src/modules/spreadsheet-import/steps/components/MatchColumnsStep/components/ColumnGrid.tsx
-msgid "Twenty fields"
-msgstr "Pole Twenty"
-
-#. js-lingui-id: pNo8xt
-#: src/pages/settings/ai/components/SettingsAiModelsTab.tsx
-msgid "Twenty fills each level with the best model that meets your requirements"
-msgstr "Twenty zaplní každou úroveň nejlepším modelem, který splňuje vaše požadavky"
-
 #. js-lingui-id: WGKXUo
 #: src/modules/getting-started/components/GettingStartedBookCallSummary.tsx
 msgid "Twenty team"
 msgstr "Tým Twenty"
-
-#. js-lingui-id: qUadjH
-#: src/modules/onboarding/components/OnboardingInviteTeamSkipDialog.tsx
-msgid "Twenty works better with your team"
-msgstr "Twenty funguje lépe s vaším týmem"
 
 #. js-lingui-id: YIjS4q
 #: src/modules/ai/hooks/useAgentModelCapabilities.ts
@@ -32554,10 +32554,10 @@ msgstr "Týdně"
 msgid "weeks"
 msgstr ""
 
-#. js-lingui-id: nTuObL
+#. js-lingui-id: O2XWQ+
 #: src/pages/auth/SignInUp.tsx
-msgid "Welcome to Twenty"
-msgstr "Vítejte ve Twenty"
+msgid "Welcome to Nortdesk"
+msgstr "Vítejte ve Nortdesk"
 
 #. js-lingui-id: t8ZvkC
 #: src/modules/onboarding/components/WorkspaceSetupChatPreamble.tsx

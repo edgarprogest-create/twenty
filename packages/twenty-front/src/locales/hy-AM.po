@@ -2621,10 +2621,10 @@ msgstr "Ավելացրեք Twenty MCP սպասարկիչը ձեր LibreChat-ի �
 msgid "Add the Twenty remote server with LM Studio's install link."
 msgstr "Ավելացրեք Twenty հեռավար սպասարկիչը LM Studio-ի install հղումով։"
 
-#. js-lingui-id: BTFMKE
+#. js-lingui-id: /PFBsN
 #: src/pages/settings/communications/SettingsWorkspaceCommunicationGroupChannelDetail.tsx
-msgid "Add these records at your DNS provider. Twenty checks them automatically."
-msgstr "Ավելացրեք այս գրառումները ձեր DNS մատակարարի մոտ։ Twenty-ն դրանք ավտոմատ ստուգում է։"
+msgid "Add these records at your DNS provider. Nortdesk checks them automatically."
+msgstr "Ավելացրեք այս գրառումները ձեր DNS մատակարարի մոտ։ Nortdesk-ն դրանք ավտոմատ ստուգում է։"
 
 #. js-lingui-id: Bc+ryO
 #: src/modules/related-record-paths/components/SettingsObjectRelatedRecordPathPicker.tsx
@@ -4800,10 +4800,10 @@ msgstr "Ինքնաբար ստեղծել անձանց գրառումներ՝ էլ
 msgid "Automatically install this app on every newly created workspace"
 msgstr "Ավտոմատ կերպով տեղադրել այս հավելվածը բոլոր նոր ստեղծված աշխատանքային տարածքներում"
 
-#. js-lingui-id: MHsVk5
+#. js-lingui-id: OpDJeh
 #: src/pages/settings/ai/components/SettingsAiModelTiersPreview.tsx
-msgid "Automatically selected by Twenty for this mode."
-msgstr "Twenty-ն ավտոմատ ընտրում է այս ռեժիմի համար։"
+msgid "Automatically selected by Nortdesk for this mode."
+msgstr "Nortdesk-ն ավտոմատ ընտրում է այս ռեժիմի համար։"
 
 #. js-lingui-id: XFGV21
 #: src/pages/settings/applications/tabs/SettingsApplicationAutoUpdateSection.tsx
@@ -5399,10 +5399,10 @@ msgstr "հեղինակ՝ {author}"
 msgid "by {trimmedAuthor}"
 msgstr "հեղինակ՝ {trimmedAuthor}"
 
-#. js-lingui-id: 8Pfllj
+#. js-lingui-id: /RwGUh
 #: src/modules/auth/sign-in-up/components/FooterNote.tsx
-msgid "By using Twenty, you agree to the"
-msgstr "Օգտագործելով Twenty-ն՝ դուք համաձայնվում եք"
+msgid "By using Nortdesk, you agree to the"
+msgstr "Օգտագործելով Nortdesk-ն՝ դուք համաձայնվում եք"
 
 #. js-lingui-id: 7l+dLC
 #: src/modules/marketplace/constants/PermissionFlagSummaryConfigs.ts
@@ -6030,10 +6030,10 @@ msgstr "Փոխեք, թե որտեղ են AI մատակարարները մշակ�
 msgid "Changes"
 msgstr "Փոփոխություններ"
 
-#. js-lingui-id: OhVo1W
+#. js-lingui-id: Qmgqk8
 #: src/modules/settings/applications/components/SettingsApplicationIframeMediaPermissionsSection.tsx
-msgid "Changes saved. Reload open Twenty tabs to apply the updated permissions. Reloading ends active calls and recordings."
-msgstr "Փոփոխությունները պահվել են։ Թարմացված թույլտվությունները կիրառելու համար վերաբեռնեք բաց Twenty ներդիրները։ Վերաբեռնելն ավարտում է ակտիվ զանգերն ու ձայնագրումները։"
+msgid "Changes saved. Reload open Nortdesk tabs to apply the updated permissions. Reloading ends active calls and recordings."
+msgstr "Փոփոխությունները պահվել են։ Թարմացված թույլտվությունները կիրառելու համար վերաբեռնեք բաց Nortdesk ներդիրները։ Վերաբեռնելն ավարտում է ակտիվ զանգերն ու ձայնագրումները։"
 
 #. js-lingui-id: oRH6Dq
 #: src/modules/metadata-error-handler/hooks/useMetadataErrorHandler.ts
@@ -8151,10 +8151,10 @@ msgstr "Հաշվել բոլորը"
 msgid "Count by"
 msgstr "Հաշվել ըստ"
 
-#. js-lingui-id: EEqRLn
+#. js-lingui-id: VCHWKQ
 #: src/modules/settings/workspace/components/ClickTrackingSwitch.tsx
-msgid "Count clicks by routing campaign links through Twenty before the original page."
-msgstr "Հաշվել սեղմումները՝ արշավի հղումները սկզբնական էջից առաջ Twenty-ի միջոցով ուղղորդելով։"
+msgid "Count clicks by routing campaign links through Nortdesk before the original page."
+msgstr "Հաշվել սեղմումները՝ արշավի հղումները սկզբնական էջից առաջ Nortdesk-ի միջոցով ուղղորդելով։"
 
 #. js-lingui-id: vQJINq
 #: src/modules/object-record/record-board/record-board-column/utils/getAggregateOperationLabel.ts
@@ -15518,10 +15518,10 @@ msgstr "Ներմուծել միայն ընտրված թղթապանակները/
 msgid "Import or add the MCP configuration from JetBrains settings."
 msgstr "Ներմուծեք կամ ավելացրեք MCP կազմաձևը JetBrains-ի կարգավորումներից։"
 
-#. js-lingui-id: LHHO6e
+#. js-lingui-id: u4Yi0H
 #: src/modules/getting-started/constants/GettingStartedImportPrompt.ts
-msgid "Import the attached files into Twenty. Work out which records they contain and shape the workspace around them: reuse the objects and fields that fit, add the ones that are missing, then create the records and link them together."
-msgstr "Ներմուծեք կցված ֆայլերը Twenty։ Որոշեք, թե ինչ գրառումներ են դրանք պարունակում, և ձևավորեք աշխատանքային տարածքը դրանց շուրջ. վերօգտագործեք համապատասխան օբյեկտներն ու դաշտերը, ավելացրեք բացակայողները, ապա ստեղծեք գրառումները և կապեք դրանք միմյանց։"
+msgid "Import the attached files into Nortdesk. Work out which records they contain and shape the workspace around them: reuse the objects and fields that fit, add the ones that are missing, then create the records and link them together."
+msgstr "Ներմուծեք կցված ֆայլերը Nortdesk։ Որոշեք, թե ինչ գրառումներ են դրանք պարունակում, և ձևավորեք աշխատանքային տարածքը դրանց շուրջ. վերօգտագործեք համապատասխան օբյեկտներն ու դաշտերը, ավելացրեք բացակայողները, ապա ստեղծեք գրառումները և կապեք դրանք միմյանց։"
 
 #. js-lingui-id: vXTVX9
 #: src/pages/onboarding/ImportContacts.tsx
@@ -16492,6 +16492,12 @@ msgstr "Կանբան վիջեթ"
 msgid "Keep executing the next nodes even if this one fails"
 msgstr "Շարունակել գործարկել հաջորդ հանգույցները, նույնիսկ եթե սա ձախողվի"
 
+#. js-lingui-id: JLBgKS
+#: src/modules/getting-started/components/GettingStartedKeepPlanButton.tsx
+#: src/modules/getting-started/components/GettingStartedKeepPlanButton.tsx
+msgid "Keep Nortdesk"
+msgstr "Պահպանել Nortdesk"
+
 #. js-lingui-id: AHYRpC
 #: src/modules/settings/unsubscribers/utils/getUnsubscribePageTrackingCopy.ts
 msgid "Keep tracking my clicks"
@@ -16506,12 +16512,6 @@ msgstr "Շարունակել հետևել իմ բացումներին"
 #: src/modules/settings/unsubscribers/utils/getUnsubscribePageTrackingCopy.ts
 msgid "Keep tracking my opens and clicks"
 msgstr "Շարունակել հետևել իմ բացումներին և սեղմումներին"
-
-#. js-lingui-id: TOIQKe
-#: src/modules/getting-started/components/GettingStartedKeepPlanButton.tsx
-#: src/modules/getting-started/components/GettingStartedKeepPlanButton.tsx
-msgid "Keep Twenty"
-msgstr "Պահպանել Twenty"
 
 #. js-lingui-id: 7sMeHQ
 #: src/modules/workflow/workflow-steps/workflow-actions/http-request-action/components/KeyValuePairInput.tsx
@@ -18636,10 +18636,10 @@ msgstr "Մոդելը պարտադիր է"
 msgid "Model tier · switches to an allowed model"
 msgstr "Մոդելի մակարդակ · անցնում է թույլատրված մոդելի"
 
-#. js-lingui-id: iaurWj
+#. js-lingui-id: RZQwEb
 #: src/pages/settings/ai/components/SettingsAiModelsTab.tsx
-msgid "Model used when you chat with Twenty"
-msgstr "Մոդել, որն օգտագործվում է Twenty-ի հետ զրուցելիս"
+msgid "Model used when you chat with Nortdesk"
+msgstr "Մոդել, որն օգտագործվում է Nortdesk-ի հետ զրուցելիս"
 
 #. js-lingui-id: //nm2/
 #: src/modules/settings/ai/utils/getSettingsAiTabs.ts
@@ -20646,6 +20646,27 @@ msgstr "Ոչ մեկը"
 msgid "None, only send the message"
 msgstr "Ոչ մեկը, միայն ուղարկել հաղորդագրությունը"
 
+#. js-lingui-id: 1uzs0e
+#: src/pages/onboarding/SyncEmails.tsx
+msgid "Nortdesk adds the people you email and meet, and keeps them up to date without manual data entry."
+msgstr "Nortdesk-ն ավելացնում է այն մարդկանց, որոնց նամակ եք ուղարկում և հանդիպում, ու պահում է նրանց տվյալները թարմ՝ առանց տվյալների ձեռքով մուտքագրման։"
+
+#. js-lingui-id: y0oaih
+#: src/modules/getting-started/components/step-preview/GettingStartedImportPreview.tsx
+#: src/modules/spreadsheet-import/steps/components/MatchColumnsStep/components/ColumnGrid.tsx
+msgid "Nortdesk fields"
+msgstr "Nortdesk դաշտեր"
+
+#. js-lingui-id: ooQFQN
+#: src/pages/settings/ai/components/SettingsAiModelsTab.tsx
+msgid "Nortdesk fills each level with the best model that meets your requirements"
+msgstr "Nortdesk-ը յուրաքանչյուր մակարդակը համալրում է ձեր պահանջներին համապատասխանող լավագույն մոդելով"
+
+#. js-lingui-id: 6M+NMK
+#: src/modules/onboarding/components/OnboardingInviteTeamSkipDialog.tsx
+msgid "Nortdesk works better with your team"
+msgstr "Nortdesk-ն ավելի լավ է աշխատում ձեր թիմի հետ"
+
 #. js-lingui-id: 1IipHp
 #: src/modules/localization/hooks/useLocaleOptions.ts
 msgid "Norwegian"
@@ -22015,10 +22036,10 @@ msgstr "Էջերի դասավորություններ"
 msgid "Page name"
 msgstr "Էջի անուն"
 
-#. js-lingui-id: NRvxzv
+#. js-lingui-id: pwoEje
 #: src/pages/not-found/NotFound.tsx
-msgid "Page Not Found | Twenty"
-msgstr "Էջը չի գտնվել | Twenty"
+msgid "Page Not Found | Nortdesk"
+msgstr "Էջը չի գտնվել | Nortdesk"
 
 #. js-lingui-id: QbrUIo
 #: src/modules/log-console/constants/LogConsoleSources.tsx
@@ -28693,10 +28714,10 @@ msgstr "Ձեր OpenAI-ին համատեղելի մատակարարի API endpoin
 msgid "The AWS region for Bedrock"
 msgstr "AWS տարածաշրջանը Bedrock-ի համար"
 
-#. js-lingui-id: bEyeZg
+#. js-lingui-id: RPuZ/+
 #: src/modules/applications/utils/getStandardApplicationDescription.ts
-msgid "The base data model every Twenty workspace runs on."
-msgstr "Հիմնական տվյալների մոդելը, որի վրա աշխատում է Twenty-ի յուրաքանչյուր աշխատատարածք։"
+msgid "The base data model every Nortdesk workspace runs on."
+msgstr "Հիմնական տվյալների մոդելը, որի վրա աշխատում է Nortdesk-ի յուրաքանչյուր աշխատատարածք։"
 
 #. js-lingui-id: 832YJ9
 #: src/modules/validation-rules/constants/ValidationRuleKeywords.ts
@@ -30341,36 +30362,15 @@ msgstr "True-ը դարձնում է false, իսկ false-ը՝ true։"
 msgid "Turquoise"
 msgstr "Փիրուզագույն"
 
-#. js-lingui-id: 8pmRvi
-#: src/pages/onboarding/SyncEmails.tsx
-msgid "Twenty adds the people you email and meet, and keeps them up to date without manual data entry."
-msgstr "Twenty-ն ավելացնում է այն մարդկանց, որոնց նամակ եք ուղարկում և հանդիպում, ու պահում է նրանց տվյալները թարմ՝ առանց տվյալների ձեռքով մուտքագրման։"
-
 #. js-lingui-id: UXtQTZ
 #: src/modules/settings/privacy/components/SettingsPrivacySafeguards.tsx
 msgid "Twenty Cloud"
 msgstr "Twenty Cloud"
 
-#. js-lingui-id: JnaRPe
-#: src/modules/getting-started/components/step-preview/GettingStartedImportPreview.tsx
-#: src/modules/spreadsheet-import/steps/components/MatchColumnsStep/components/ColumnGrid.tsx
-msgid "Twenty fields"
-msgstr "Twenty դաշտեր"
-
-#. js-lingui-id: pNo8xt
-#: src/pages/settings/ai/components/SettingsAiModelsTab.tsx
-msgid "Twenty fills each level with the best model that meets your requirements"
-msgstr "Twenty-ը յուրաքանչյուր մակարդակը համալրում է ձեր պահանջներին համապատասխանող լավագույն մոդելով"
-
 #. js-lingui-id: WGKXUo
 #: src/modules/getting-started/components/GettingStartedBookCallSummary.tsx
 msgid "Twenty team"
 msgstr "Twenty-ի թիմը"
-
-#. js-lingui-id: qUadjH
-#: src/modules/onboarding/components/OnboardingInviteTeamSkipDialog.tsx
-msgid "Twenty works better with your team"
-msgstr "Twenty-ն ավելի լավ է աշխատում ձեր թիմի հետ"
 
 #. js-lingui-id: YIjS4q
 #: src/modules/ai/hooks/useAgentModelCapabilities.ts
@@ -32554,10 +32554,10 @@ msgstr "Շաբաթական"
 msgid "weeks"
 msgstr "շաբաթներ"
 
-#. js-lingui-id: nTuObL
+#. js-lingui-id: O2XWQ+
 #: src/pages/auth/SignInUp.tsx
-msgid "Welcome to Twenty"
-msgstr "Բարի գալուստ Twenty"
+msgid "Welcome to Nortdesk"
+msgstr "Բարի գալուստ Nortdesk"
 
 #. js-lingui-id: t8ZvkC
 #: src/modules/onboarding/components/WorkspaceSetupChatPreamble.tsx
